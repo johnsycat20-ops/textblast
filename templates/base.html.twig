@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>{% block title %}Welcome!{% endblock %}</title>
+        <script src="/assets/tailwind.js"></script>
+        {% block stylesheets %}{% endblock %}
+    </head>
+    <body class="bg-gray-50 font-sans text-gray-900">
+        {% block body %}{% endblock %}
+        {% block javascripts %}{% endblock %}
+
+        {% include 'flash_message.html.twig' %}
+    </body>
+</html>
